@@ -28,6 +28,8 @@ description: My lifelong curated list of must-visit destinations worldwide. Join
 - [x] [Mostar][mostar] (Bosnia and Herzegovina)
 - [x] [Cavtat][cavtat] (Croatia) ❤️
 - [x] [Binnendieze][denbosch] ❤️
+- [ ] [Seville][seville] (Spain)
+- [ ] [Cordoba][cordoba] (Spain)
 - [ ] [Kraków][krakow] (Poland)
 - [ ] [Andorra][andorra]
 - [ ] [Girona][girona] (Spain)
@@ -35,8 +37,6 @@ description: My lifelong curated list of must-visit destinations worldwide. Join
 - [ ] [Reine][reine], Lofoten (Norway)
 - [ ] [Palermo][palermo] (Sicily)
 - [ ] [Napoli][napoli] (Italy)
-- [ ] [Seville][seville] (Spain)
-- [ ] [Cordoba][cordoba] (Spain)
 - [ ] [Iceland][iceland]
 - [ ] [Tangier][tangier] (Morocco)
 - [ ] [Harz][harz] (Germany)
